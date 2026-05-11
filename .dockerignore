@@ -1,0 +1,9 @@
+node_modules
+.wrangler
+.git
+.gitignore
+README.md
+src
+tsconfig.json
+package-lock.json
+.DS_Store
